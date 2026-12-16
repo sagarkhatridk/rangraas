@@ -1,0 +1,198 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-mehndi: #263c2e;
+  --color-forest: #17291f;
+  --color-ivory: #f8f0df;
+  --color-gold: #b89555;
+  --color-marigold: #e8a832;
+  --color-vermilion: #a83d2d;
+  --color-terracotta: #b86e50;
+  /* terracotta for small text: the base shade is 3.4:1 on ivory, this one is 5.7:1 on ivory and 4.9:1 on beige */
+  --color-terracotta-ink: #8f4c33;
+  --color-beige: #dccdb2;
+  --color-brown: #453128;
+
+  --font-serif: 'Cormorant Garamond', 'Noto Serif Devanagari', Georgia, serif;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-deva: 'Noto Serif Devanagari', 'Cormorant Garamond', serif;
+
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  html,
+  body {
+    background: var(--color-ivory) !important;
+  }
+  body {
+    /* Cormorant's default old-style figures make "01" read as "OI": use lining figures everywhere */
+    font-variant-numeric: lining-nums;
+    @apply bg-ivory text-brown font-sans antialiased;
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif;
+    text-wrap: balance;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-marigold);
+    color: var(--color-forest);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-marigold);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1320px] px-5 sm:px-8 lg:px-12;
+  }
+  .label {
+    @apply font-sans text-[11px] font-medium uppercase tracking-[0.32em];
+  }
+  .deva {
+    font-family: var(--font-deva);
+    letter-spacing: 0;
+  }
+  .display {
+    @apply font-serif font-medium leading-[0.95];
+    font-size: clamp(2.6rem, 7vw, 6.4rem);
+  }
+  .h-section {
+    @apply font-serif font-medium leading-[1.02];
+    font-size: clamp(2.2rem, 4.6vw, 4.4rem);
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-3 rounded-full px-7 py-3.5 font-sans text-[13px] font-medium uppercase tracking-[0.18em] transition-[background,color,transform,box-shadow] duration-300;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-3 rounded-full px-7 py-3.5 font-sans text-[13px] font-medium uppercase tracking-[0.18em] transition-[background,color,transform,box-shadow] duration-300 bg-gold text-forest hover:bg-marigold;
+  }
+  .btn-line {
+    @apply inline-flex items-center justify-center gap-3 rounded-full px-7 py-3.5 font-sans text-[13px] font-medium uppercase tracking-[0.18em] transition-[background,color,transform,box-shadow] duration-300 border border-current hover:bg-ivory hover:text-forest;
+  }
+  .btn-dark {
+    @apply inline-flex items-center justify-center gap-3 rounded-full px-7 py-3.5 font-sans text-[13px] font-medium uppercase tracking-[0.18em] transition-[background,color,transform,box-shadow] duration-300 bg-forest text-ivory hover:bg-mehndi;
+  }
+  .link-u {
+    background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+    transition: background-size 0.45s var(--ease-silk);
+  }
+  .link-u:hover {
+    background-size: 100% 1px;
+  }
+
+  /* A Mughal cusped arch used as an image frame. */
+  .arch {
+    -webkit-mask: url('../assets/arch-mask.svg') center / 100% 100% no-repeat;
+    mask: url('../assets/arch-mask.svg') center / 100% 100% no-repeat;
+  }
+  .arch-soft {
+    border-radius: 999px 999px 0 0;
+  }
+
+  /* Repeating jaali lattice, drawn in CSS. */
+  .jaali {
+    background-image:
+      radial-gradient(circle at 50% 50%, transparent 38%, currentColor 39%, currentColor 43%, transparent 44%),
+      linear-gradient(45deg, transparent 47%, currentColor 48%, currentColor 52%, transparent 53%),
+      linear-gradient(-45deg, transparent 47%, currentColor 48%, currentColor 52%, transparent 53%);
+    background-size: 36px 36px;
+  }
+  .grain::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.07;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+/* Reveals: hidden until GSAP shows them, but only once JS has run (no flash of hidden content without JS). */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+}
+.js [data-reveal='img'] {
+  opacity: 1;
+  transform: none;
+  clip-path: inset(100% 0 0 0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal],
+  .js [data-reveal='img'] {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.skip-link {
+  position: fixed;
+  left: 16px;
+  top: -60px;
+  z-index: 100;
+  transition: top 0.2s;
+}
+.skip-link:focus {
+  top: 16px;
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-1.6deg);
+  }
+  50% {
+    transform: rotate(1.6deg);
+  }
+}
+.sway {
+  transform-origin: 50% 0;
+  animation: sway 7s ease-in-out infinite;
+}
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spin-slow {
+  animation: spin-slow 120s linear infinite;
+}
+@keyframes scroll-dot {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(26px);
+    opacity: 0;
+  }
+}
+
+.has-art-cursor [data-cursor] {
+  cursor: none;
+}

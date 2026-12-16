@@ -1,0 +1,78 @@
+# slug	source	category	alt
+bridal-rings	px:29311978	bridal	Bride's hands with deep red bridal mehndi, statement rings and red bangles
+bridal-jewels	px:40121877	bridal	Bridal hands with fine mehndi, kundan rings and red chooda bangles
+bridal-pink	px:30370332	bridal	Fine bridal mehndi on both hands, resting on a pink lehenga
+bridal-lehenga	px:38380703	bridal	Hands with bridal mehndi and bangles against a red embroidered lehenga
+bridal-sequins	px:39011950	bridal	Bridal mehndi on hands resting on a sequinned lehenga
+bridal-bangles	px:37450264	bridal	Mehndi hands with gold and purple bangles
+bridal-ring-detail	px:29311987	bridal	Close-up of bridal mehndi with a round statement ring
+bridal-red-saree	px:35808594	bridal	Mehndi hands with gold bangles on a red silk saree
+bridal-gold	px:41254864	bridal	Upturned palms with dense mehndi and stacked gold bangles
+bridal-palms-gold	px:41254857	bridal	Palms covered in bridal mehndi with gold bangles
+bridal-yellow	px:40954379	bridal	Bride's hands with dark intricate mehndi over a yellow outfit
+bridal-open-palms	px:38147796	bridal	Open palms with bridal mehndi and red-and-white bangles
+bridal-shakha	px:38230058	bridal	Bridal mehndi with white shakha and red pola bangles
+bridal-ring	us:1691627815471-0531b1d72fba	bridal	Bride's hand with mehndi and gold jewellery
+bridal-handhold	us:1621801306185-8c0ccf9c8eb8	bridal	Two hands with mehndi and red bangles held together
+bridal-red-dupatta	px:32934711	bridal	Bride in red holding her mehndi hands together
+bridal-sari	px:34245192	bridal	Bridal mehndi hands with red bangles on a magenta sari
+bridal-initials	px:30641391	bridal	Soft-toned bridal mehndi with initials hidden in the design
+feet-marigold	px:30868063	bridal	Bridal mehndi on feet surrounded by marigold flowers
+feet-yellow	px:11484582	bridal	Dense bridal mehndi on feet beside a yellow outfit
+feet-mandala	px:21568654	bridal	Bridal feet mehndi resting on a yellow cloth
+feet-hands	px:33557621	bridal	Mehndi on hands and feet together
+feet-anklet	px:13156143	bridal	Bridal feet mehndi with silver anklets
+trad-full	px:29092945	traditional	Full-coverage traditional mehndi on both hands
+trad-palms-white	px:12606670	traditional	Traditional floral mehndi on both palms
+trad-palms-blue	px:33452611	traditional	Traditional mehndi palms over a blue printed cloth
+trad-green	px:40519157	traditional	Upturned palms with traditional mehndi
+trad-dark	px:40347701	traditional	Traditional mehndi with white nails on a dark outfit
+trad-black	px:12872530	traditional	Hands with dark mehndi against a black background
+trad-carpet	us:1730003873829-09b4b16444c1	traditional	Traditional mehndi hands over a red patterned carpet
+trad-green-silk	px:36741703	traditional	Traditional mehndi on hands resting on green silk
+trad-olive	px:35490996	traditional	Mehndi on both hands held out
+raj-figure	us:1525135850648-b42365991054	rajasthani	Rajasthani-style mehndi with a figure motif on the hand
+raj-arm	px:18972909	rajasthani	Mehndi running from fingertips up the arm
+raj-palm	us:1623217509141-6f735087b50c	rajasthani	Palm with a central mandala and dense surrounding pattern
+raj-orange	px:13155761	rajasthani	Dense mehndi on a hand against an orange background
+arabic-trail	us:1566829682463-2aa5f6c8afd8	arabic	Arabic-style trailing mehndi along the hand and arm
+arabic-teal	px:5088775	arabic	Arabic-style mehndi with chain details across the hand
+arabic-wood	us:1764640848891-9b23d3632ccf	arabic	Bold Arabic floral mehndi on the back of a hand
+indo-bold	us:1708803962954-1893114321f0	indo-arabic	Indo-Arabic mehndi with bold florals and fine fill
+indo-shade	us:1556536088-f010a312a8d3	indo-arabic	Shaded Indo-Arabic mehndi on both hands
+indo-bangles	px:30215061	indo-arabic	Indo-Arabic mehndi on hands with red bangles
+minimal-mandala	px:5598586	minimal	A single mandala on the back of the hand
+minimal-palm	px:19143011	minimal	Simple round motifs on open palms
+minimal-roses	us:1572969147844-920fff94e326	minimal	Light floral mehndi on a hand holding white roses
+festive-ribbons	px:36581308	festive	Festive mehndi palms tied with yellow ribbons
+festive-marigold	us:1771992230380-bc023f41771e	festive	Festive mehndi hand among marigolds
+festive-palms	px:11925938	festive	Festive mandala mehndi on both palms
+festive-rounds	us:1530785404354-f4ed0206a0d1	festive	Round festive mehndi motifs on both palms
+festive-ritual	us:1753597944071-39780d393400	festive	Mehndi hands holding a shell during a ritual
+apply-cone	px:38292684	process	A mehndi cone drawing the first lines on a palm
+apply-purple	px:2678412	process	Mehndi being applied with a cone on a purple cloth
+apply-red	px:30708202	process	An artist applying mehndi on a hand over a red cloth
+apply-pillow	us:1792928179580-e7428974d383	process	An artist adding fine lines to a nearly finished hand
+apply-yellow	px:32010607	process	A cone drawing a mandala onto a palm
+apply-hand	px:11717790	process	Mehndi being applied over a floral print
+apply-foot	px:12529883	process	An artist applying mehndi to a foot
+apply-table	px:8751537	process	Mehndi being applied at a marble table
+arch-courtyard	px:31426712	architecture	A courtyard seen through a Rajasthani arched entrance
+arch-sky	px:39141927	architecture	A palace courtyard framed by a pointed arch
+arch-yellow	px:36562003	architecture	A haveli courtyard with arches on every floor
+arch-carved	px:33846113	architecture	A carved sandstone archway inside a palace
+arch-jharokha	px:36818394	architecture	Carved jharokha balconies on a haveli
+arch-doorway	px:37415403	architecture	A haveli interior seen through a dark doorway
+arch-jaisalmer	px:41349255	architecture	An ornate jharokha in Jaisalmer
+arch-jaali	px:39574623	architecture	A courtyard with jaali screens and pillars
+decor-garlands	px:12087682	decor	Strings of orange and yellow marigold garlands
+decor-torans	us:1784103395646-d81480c0c163	decor	Bright marigold and flower torans hanging in a row
+decor-hanging	px:36652869	decor	Marigold garlands hanging against a pale sky
+decor-rangoli	px:32550174	decor	A marigold and rose flower arrangement
+decor-lamp	px:34705732	decor	A tall brass oil lamp glowing in the dark
+decor-diyas	px:36141285	decor	Rows of brass diyas with bright flames
+decor-diya-dark	px:39642244	decor	Two clay diyas glowing in the dark
+decor-thali	us:1794550399755-2e72c031cca2	decor	A brass thali filled with lit diyas
+decor-entrance	px:33508474	decor	A wedding entrance decorated with marigold torans
+decor-ceremony	px:38773214	decor	Hands and bangles during an Indian wedding ritual
+decor-ritual	px:38773211	decor	Hands meeting during a wedding ceremony

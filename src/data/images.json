@@ -1,0 +1,541 @@
+{
+ "bridal-rings": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "bridal",
+  "alt": "Bride's hands with deep red bridal mehndi, statement rings and red bangles",
+  "src": "px:29311978"
+ },
+ "bridal-jewels": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Bridal hands with fine mehndi, kundan rings and red chooda bangles",
+  "src": "px:40121877"
+ },
+ "bridal-pink": {
+  "w": 1600,
+  "h": 2397,
+  "cat": "bridal",
+  "alt": "Fine bridal mehndi on both hands, resting on a pink lehenga",
+  "src": "px:30370332"
+ },
+ "bridal-lehenga": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Hands with bridal mehndi and bangles against a red embroidered lehenga",
+  "src": "px:38380703"
+ },
+ "bridal-sequins": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "bridal",
+  "alt": "Bridal mehndi on hands resting on a sequinned lehenga",
+  "src": "px:39011950"
+ },
+ "bridal-bangles": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Mehndi hands with gold and purple bangles",
+  "src": "px:37450264"
+ },
+ "bridal-ring-detail": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Close-up of bridal mehndi with a round statement ring",
+  "src": "px:29311987"
+ },
+ "bridal-red-saree": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Mehndi hands with gold bangles on a red silk saree",
+  "src": "px:35808594"
+ },
+ "bridal-gold": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "bridal",
+  "alt": "Upturned palms with dense mehndi and stacked gold bangles",
+  "src": "px:41254864"
+ },
+ "bridal-palms-gold": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Palms covered in bridal mehndi with gold bangles",
+  "src": "px:41254857"
+ },
+ "bridal-yellow": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "bridal",
+  "alt": "Bride's hands with dark intricate mehndi over a yellow outfit",
+  "src": "px:40954379"
+ },
+ "bridal-open-palms": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "bridal",
+  "alt": "Open palms with bridal mehndi and red-and-white bangles",
+  "src": "px:38147796"
+ },
+ "bridal-shakha": {
+  "w": 1600,
+  "h": 2133,
+  "cat": "bridal",
+  "alt": "Bridal mehndi with white shakha and red pola bangles",
+  "src": "px:38230058"
+ },
+ "bridal-ring": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Bride's hand with mehndi and gold jewellery",
+  "src": "us:1691627815471-0531b1d72fba"
+ },
+ "bridal-handhold": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Two hands with mehndi and red bangles held together",
+  "src": "us:1621801306185-8c0ccf9c8eb8"
+ },
+ "bridal-red-dupatta": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "bridal",
+  "alt": "Bride in red holding her mehndi hands together",
+  "src": "px:32934711"
+ },
+ "bridal-sari": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Bridal mehndi hands with red bangles on a magenta sari",
+  "src": "px:34245192"
+ },
+ "bridal-initials": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "bridal",
+  "alt": "Soft-toned bridal mehndi with initials hidden in the design",
+  "src": "px:30641391"
+ },
+ "feet-marigold": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "bridal",
+  "alt": "Bridal mehndi on feet surrounded by marigold flowers",
+  "src": "px:30868063"
+ },
+ "feet-yellow": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Dense bridal mehndi on feet beside a yellow outfit",
+  "src": "px:11484582"
+ },
+ "feet-mandala": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Bridal feet mehndi resting on a yellow cloth",
+  "src": "px:21568654"
+ },
+ "feet-hands": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Mehndi on hands and feet together",
+  "src": "px:33557621"
+ },
+ "feet-anklet": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "bridal",
+  "alt": "Bridal feet mehndi with silver anklets",
+  "src": "px:13156143"
+ },
+ "trad-full": {
+  "w": 1600,
+  "h": 1031,
+  "cat": "traditional",
+  "alt": "Full-coverage traditional mehndi on both hands",
+  "src": "px:29092945"
+ },
+ "trad-palms-white": {
+  "w": 1600,
+  "h": 1068,
+  "cat": "traditional",
+  "alt": "Traditional floral mehndi on both palms",
+  "src": "px:12606670"
+ },
+ "trad-palms-blue": {
+  "w": 1600,
+  "h": 1989,
+  "cat": "traditional",
+  "alt": "Traditional mehndi palms over a blue printed cloth",
+  "src": "px:33452611"
+ },
+ "trad-green": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "traditional",
+  "alt": "Upturned palms with traditional mehndi",
+  "src": "px:40519157"
+ },
+ "trad-dark": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "traditional",
+  "alt": "Traditional mehndi with white nails on a dark outfit",
+  "src": "px:40347701"
+ },
+ "trad-black": {
+  "w": 1600,
+  "h": 1200,
+  "cat": "traditional",
+  "alt": "Hands with dark mehndi against a black background",
+  "src": "px:12872530"
+ },
+ "trad-carpet": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "traditional",
+  "alt": "Traditional mehndi hands over a red patterned carpet",
+  "src": "us:1730003873829-09b4b16444c1"
+ },
+ "trad-green-silk": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "traditional",
+  "alt": "Traditional mehndi on hands resting on green silk",
+  "src": "px:36741703"
+ },
+ "trad-olive": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "traditional",
+  "alt": "Mehndi on both hands held out",
+  "src": "px:35490996"
+ },
+ "raj-figure": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "rajasthani",
+  "alt": "Rajasthani-style mehndi with a figure motif on the hand",
+  "src": "us:1525135850648-b42365991054"
+ },
+ "raj-arm": {
+  "w": 1600,
+  "h": 2844,
+  "cat": "rajasthani",
+  "alt": "Mehndi running from fingertips up the arm",
+  "src": "px:18972909"
+ },
+ "raj-palm": {
+  "w": 1600,
+  "h": 2397,
+  "cat": "rajasthani",
+  "alt": "Palm with a central mandala and dense surrounding pattern",
+  "src": "us:1623217509141-6f735087b50c"
+ },
+ "raj-orange": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "rajasthani",
+  "alt": "Dense mehndi on a hand against an orange background",
+  "src": "px:13155761"
+ },
+ "arabic-trail": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "arabic",
+  "alt": "Arabic-style trailing mehndi along the hand and arm",
+  "src": "us:1566829682463-2aa5f6c8afd8"
+ },
+ "arabic-teal": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "arabic",
+  "alt": "Arabic-style mehndi with chain details across the hand",
+  "src": "px:5088775"
+ },
+ "arabic-wood": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "arabic",
+  "alt": "Bold Arabic floral mehndi on the back of a hand",
+  "src": "us:1764640848891-9b23d3632ccf"
+ },
+ "indo-bold": {
+  "w": 1600,
+  "h": 2133,
+  "cat": "indo-arabic",
+  "alt": "Indo-Arabic mehndi with bold florals and fine fill",
+  "src": "us:1708803962954-1893114321f0"
+ },
+ "indo-shade": {
+  "w": 1600,
+  "h": 2397,
+  "cat": "indo-arabic",
+  "alt": "Shaded Indo-Arabic mehndi on both hands",
+  "src": "us:1556536088-f010a312a8d3"
+ },
+ "indo-bangles": {
+  "w": 1600,
+  "h": 1065,
+  "cat": "indo-arabic",
+  "alt": "Indo-Arabic mehndi on hands with red bangles",
+  "src": "px:30215061"
+ },
+ "minimal-mandala": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "minimal",
+  "alt": "A single mandala on the back of the hand",
+  "src": "px:5598586"
+ },
+ "minimal-palm": {
+  "w": 1600,
+  "h": 1065,
+  "cat": "minimal",
+  "alt": "Simple round motifs on open palms",
+  "src": "px:19143011"
+ },
+ "minimal-roses": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "minimal",
+  "alt": "Light floral mehndi on a hand holding white roses",
+  "src": "us:1572969147844-920fff94e326"
+ },
+ "festive-ribbons": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "festive",
+  "alt": "Festive mehndi palms tied with yellow ribbons",
+  "src": "px:36581308"
+ },
+ "festive-marigold": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "festive",
+  "alt": "Festive mehndi hand among marigolds",
+  "src": "us:1771992230380-bc023f41771e"
+ },
+ "festive-palms": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "festive",
+  "alt": "Festive mandala mehndi on both palms",
+  "src": "px:11925938"
+ },
+ "festive-rounds": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "festive",
+  "alt": "Round festive mehndi motifs on both palms",
+  "src": "us:1530785404354-f4ed0206a0d1"
+ },
+ "festive-ritual": {
+  "w": 1600,
+  "h": 2000,
+  "cat": "festive",
+  "alt": "Mehndi hands holding a shell during a ritual",
+  "src": "us:1753597944071-39780d393400"
+ },
+ "apply-cone": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "process",
+  "alt": "A mehndi cone drawing the first lines on a palm",
+  "src": "px:38292684"
+ },
+ "apply-purple": {
+  "w": 1600,
+  "h": 1068,
+  "cat": "process",
+  "alt": "Mehndi being applied with a cone on a purple cloth",
+  "src": "px:2678412"
+ },
+ "apply-red": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "process",
+  "alt": "An artist applying mehndi on a hand over a red cloth",
+  "src": "px:30708202"
+ },
+ "apply-pillow": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "process",
+  "alt": "An artist adding fine lines to a nearly finished hand",
+  "src": "us:1792928179580-e7428974d383"
+ },
+ "apply-yellow": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "process",
+  "alt": "A cone drawing a mandala onto a palm",
+  "src": "px:32010607"
+ },
+ "apply-hand": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "process",
+  "alt": "Mehndi being applied over a floral print",
+  "src": "px:11717790"
+ },
+ "apply-foot": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "process",
+  "alt": "An artist applying mehndi to a foot",
+  "src": "px:12529883"
+ },
+ "apply-table": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "process",
+  "alt": "Mehndi being applied at a marble table",
+  "src": "px:8751537"
+ },
+ "arch-courtyard": {
+  "w": 1600,
+  "h": 2842,
+  "cat": "architecture",
+  "alt": "A courtyard seen through a Rajasthani arched entrance",
+  "src": "px:31426712"
+ },
+ "arch-sky": {
+  "w": 1600,
+  "h": 2136,
+  "cat": "architecture",
+  "alt": "A palace courtyard framed by a pointed arch",
+  "src": "px:39141927"
+ },
+ "arch-yellow": {
+  "w": 1600,
+  "h": 2133,
+  "cat": "architecture",
+  "alt": "A haveli courtyard with arches on every floor",
+  "src": "px:36562003"
+ },
+ "arch-carved": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "architecture",
+  "alt": "A carved sandstone archway inside a palace",
+  "src": "px:33846113"
+ },
+ "arch-jharokha": {
+  "w": 1600,
+  "h": 2402,
+  "cat": "architecture",
+  "alt": "Carved jharokha balconies on a haveli",
+  "src": "px:36818394"
+ },
+ "arch-doorway": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "architecture",
+  "alt": "A haveli interior seen through a dark doorway",
+  "src": "px:37415403"
+ },
+ "arch-jaisalmer": {
+  "w": 1600,
+  "h": 2399,
+  "cat": "architecture",
+  "alt": "An ornate jharokha in Jaisalmer",
+  "src": "px:41349255"
+ },
+ "arch-jaali": {
+  "w": 1600,
+  "h": 900,
+  "cat": "architecture",
+  "alt": "A courtyard with jaali screens and pillars",
+  "src": "px:39574623"
+ },
+ "decor-garlands": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "decor",
+  "alt": "Strings of orange and yellow marigold garlands",
+  "src": "px:12087682"
+ },
+ "decor-torans": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "decor",
+  "alt": "Bright marigold and flower torans hanging in a row",
+  "src": "us:1784103395646-d81480c0c163"
+ },
+ "decor-hanging": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "decor",
+  "alt": "Marigold garlands hanging against a pale sky",
+  "src": "px:36652869"
+ },
+ "decor-rangoli": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "decor",
+  "alt": "A marigold and rose flower arrangement",
+  "src": "px:32550174"
+ },
+ "decor-lamp": {
+  "w": 1600,
+  "h": 2133,
+  "cat": "decor",
+  "alt": "A tall brass oil lamp glowing in the dark",
+  "src": "px:34705732"
+ },
+ "decor-diyas": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "decor",
+  "alt": "Rows of brass diyas with bright flames",
+  "src": "px:36141285"
+ },
+ "decor-diya-dark": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "decor",
+  "alt": "Two clay diyas glowing in the dark",
+  "src": "px:39642244"
+ },
+ "decor-thali": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "decor",
+  "alt": "A brass thali filled with lit diyas",
+  "src": "us:1794550399755-2e72c031cca2"
+ },
+ "decor-entrance": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "decor",
+  "alt": "A wedding entrance decorated with marigold torans",
+  "src": "px:33508474"
+ },
+ "decor-ceremony": {
+  "w": 1600,
+  "h": 1067,
+  "cat": "decor",
+  "alt": "Hands and bangles during an Indian wedding ritual",
+  "src": "px:38773214"
+ },
+ "decor-ritual": {
+  "w": 1600,
+  "h": 2400,
+  "cat": "decor",
+  "alt": "Hands meeting during a wedding ceremony",
+  "src": "px:38773211"
+ }
+}
