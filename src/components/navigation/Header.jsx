@@ -53,14 +53,14 @@ export default function Header() {
           <Link to="/" aria-label="RANGRAAS home" className="relative z-10">
             <Wordmark light={!solid} small={solid} />
           </Link>
-          <ul className="hidden items-center gap-7 lg:flex">
+          <ul className="hidden items-center gap-7 xl:flex">
             {NAV.map((n) => (
               <li key={n.to}>
                 <NavLink
                   to={n.to}
                   end={n.to === '/'}
                   className={({ isActive }) =>
-                    `link-u pb-1 text-[13px] tracking-[0.06em] transition-colors ${solid ? 'text-brown hover:text-forest' : 'text-ivory/85 hover:text-ivory'} ${
+                    `link-u whitespace-nowrap pb-1 text-[13px] tracking-[0.06em] transition-colors ${solid ? 'text-brown hover:text-forest' : 'text-ivory/85 hover:text-ivory'} ${
                       isActive ? (solid ? '!text-vermilion' : '!text-marigold') : ''
                     }`
                   }
@@ -71,13 +71,13 @@ export default function Header() {
             ))}
           </ul>
           <div className="flex items-center gap-3">
-            <Link to="/contact" className={`hidden sm:inline-flex ${solid ? 'btn-dark !py-2.5' : 'btn-gold !py-2.5'}`}>
+            <Link to="/contact" className={`hidden whitespace-nowrap sm:inline-flex ${solid ? 'btn-dark !py-2.5' : 'btn-gold !py-2.5'}`}>
               Book Your Appointment
             </Link>
             <button
               type="button"
               onClick={() => setOpen((o) => !o)}
-              className={`relative z-10 grid h-11 w-11 place-items-center rounded-full border lg:hidden ${
+              className={`relative z-10 grid h-11 w-11 place-items-center rounded-full border xl:hidden ${
                 solid ? 'border-brown/25 text-forest' : 'border-ivory/30 text-ivory'
               }`}
               aria-expanded={open}
@@ -94,7 +94,7 @@ export default function Header() {
         {open && (
           <motion.div
             id="mobile-menu"
-            className="fixed inset-0 -z-0 flex flex-col overflow-hidden bg-forest text-ivory lg:hidden"
+            className="fixed inset-0 -z-0 flex flex-col overflow-hidden bg-forest text-ivory xl:hidden"
             initial={{ clipPath: 'circle(0% at 92% 6%)' }}
             animate={{ clipPath: 'circle(150% at 92% 6%)' }}
             exit={{ clipPath: 'circle(0% at 92% 6%)' }}
