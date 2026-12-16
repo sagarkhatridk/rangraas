@@ -1,0 +1,16 @@
+{
+  "fps": 30,
+  "bpm": 100,
+  "overlapBeats": 1,
+  "scenes": [
+    { "id": "hook", "beats": 5 },
+    { "id": "entrance", "beats": 5 },
+    { "id": "story", "beats": 8 },
+    { "id": "mandala", "beats": 7 },
+    { "id": "bridal", "beats": 6 },
+    { "id": "gallery", "beats": 9 },
+    { "id": "process", "beats": 6 },
+    { "id": "endcard", "beats": 5 },
+    { "id": "outro", "beats": 6 }
+  ]
+}

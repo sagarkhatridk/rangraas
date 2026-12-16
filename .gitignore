@@ -1,3 +1,8 @@
 node_modules
 dist
 *.log
+
+# Instagram reel: captured frames and renders (regenerate with npm run capture / render)
+social-media/instagram-reel/public/shots
+social-media/instagram-reel/out
+

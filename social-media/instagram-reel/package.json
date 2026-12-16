@@ -1,0 +1,22 @@
+{
+  "name": "rangraas-reel",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "capture": "node capture.mjs",
+    "studio": "remotion studio src/index.jsx",
+    "render": "remotion render src/index.jsx RangraasReel out/raw.mp4 --codec=h264 --crf=16 --muted && npm run finalize",
+    "cover": "remotion still src/index.jsx RangraasReel out/cover.png --frame=66",
+    "finalize": "remotion ffmpeg -loglevel error -y -i out/raw.mp4 -vf scale=in_range=full:out_range=tv,format=yuv420p -c:v libx264 -preset slow -crf 17 -profile:v high -movflags +faststart -an out/rangraas-reel.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.550"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1"
+  }
+}
